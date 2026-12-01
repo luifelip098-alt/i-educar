@@ -12,6 +12,8 @@ use App\Models\Religion;
 use App\Models\TransportationProvider;
 use App\Models\UniformDistribution;
 use App\Services\UrlPresigner;
+use App\Services\StudentAuditService;
+use App\Services\StudentSchoolAccessService;
 use iEducar\Modules\Educacenso\Model\Nacionalidade;
 use Illuminate\Http\Exceptions\HttpResponseException;
 use Illuminate\Http\RedirectResponse;
@@ -279,6 +281,32 @@ return new class extends clsDetalhe
 
         if ($registro['cod_aluno']) {
             $this->addDetalhe(detalhe: [_cl(key: 'aluno.detalhe.codigo_aluno'), $registro['cod_aluno']]);
+        }
+
+        $studentAccess = app(StudentSchoolAccessService::class);
+        $ongoingRegistration = $studentAccess->ongoingRegistration((int) $registro['cod_aluno']);
+
+        if ($ongoingRegistration && !$studentAccess->canEdit(Auth::user(), (int) $registro['cod_aluno'])) {
+            $this->addDetalhe(detalhe: [
+                'Cadastro protegido',
+                sprintf(
+                    'Aluno cursando na escola %s. Somente usuários vinculados a essa escola podem editar.',
+                    $ongoingRegistration->school?->name ?? $ongoingRegistration->ref_ref_cod_escola
+                ),
+            ]);
+        }
+
+        $lastEdit = app(StudentAuditService::class)->lastEdit((int) $registro['cod_aluno']);
+
+        if ($lastEdit) {
+            $this->addDetalhe(detalhe: [
+                'Última edição',
+                sprintf(
+                    '%s em %s',
+                    $lastEdit['user_name'],
+                    $lastEdit['date']->format('d/m/Y H:i:s')
+                ),
+            ]);
         }
 
         // código inep
@@ -638,14 +666,17 @@ return new class extends clsDetalhe
 
         if ($this->obj_permissao->permissao_cadastra(int_processo_ap: 578, int_idpes_usuario: $this->pessoa_logada, int_soma_nivel_acesso: 7)) {
             $bloquearCadastroAluno = dbBool(val: $configuracoes['bloquear_cadastro_aluno']);
+            $canEditStudent = $studentAccess->canEdit(Auth::user(), (int) $registro['cod_aluno']);
 
             if ($bloquearCadastroAluno == false) {
                 $this->url_novo = '/module/Cadastro/aluno';
             }
 
-            $this->url_editar = '/module/Cadastro/aluno?id=' . $registro['cod_aluno'];
+            if ($canEditStudent) {
+                $this->url_editar = '/module/Cadastro/aluno?id=' . $registro['cod_aluno'];
+            }
 
-            if ($this->permissaoNovaMatricula()) {
+            if ($this->permissaoNovaMatricula() && $studentAccess->canCreateRegistration((int) $registro['cod_aluno'])) {
                 $this->array_botao[] = 'Nova matrícula';
                 $this->array_botao_url_script[] = sprintf('go("educar_matricula_cad.php?ref_cod_aluno=%d");', $registro['cod_aluno']);
             }

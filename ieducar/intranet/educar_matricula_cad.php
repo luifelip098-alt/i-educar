@@ -14,6 +14,7 @@ use App\Models\RegistrationStatus;
 use App\Services\EnrollmentService;
 use App\Services\PromotionService;
 use App\Services\SchoolClass\AvailableTimeService;
+use App\Services\StudentSchoolAccessService;
 use Illuminate\Http\Exceptions\HttpResponseException;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\DB;
@@ -283,6 +284,16 @@ return new class extends clsCadastro
         foreach ($enturmacoesParaCopiar as $enturmar) {
             $dadosDaMatricula = $this->getMatricula(matricula: $enturmar['ref_cod_matricula']);
 
+            if (!app(StudentSchoolAccessService::class)->canCreateRegistration((int) $dadosDaMatricula['ref_cod_aluno'])) {
+                $this->mensagem = 'Um ou mais alunos já possuem matrícula ativa com situação Cursando e não podem receber uma nova matrícula.';
+
+                return false;
+            }
+        }
+
+        foreach ($enturmacoesParaCopiar as $enturmar) {
+            $dadosDaMatricula = $this->getMatricula(matricula: $enturmar['ref_cod_matricula']);
+
             if ($validarCamposEducacenso && !$this->availableTimeService()->isAvailable(studentId: $dadosDaMatricula['ref_cod_aluno'], schoolClassId: $this->ref_cod_turma)) {
                 $mensagemErro = 'O aluno já está matriculado em uma turma com esse horário.';
             }
@@ -316,6 +327,13 @@ return new class extends clsCadastro
         DB::beginTransaction();
 
         $dependencia = $this->dependencia == 'on';
+
+        if (!app(StudentSchoolAccessService::class)->canCreateRegistration((int) $this->ref_cod_aluno)) {
+            $this->mensagem = 'Não é possível realizar uma nova matrícula enquanto o aluno possuir matrícula ativa com situação Cursando.';
+            DB::rollBack();
+
+            return false;
+        }
 
         if ($this->bloqueiaNovaMatricula()) {
             $this->mensagem = 'Não foi possível realizar a matrícula, o curso selecionado está configurado para não permitir a realização de novas matrículas.';
