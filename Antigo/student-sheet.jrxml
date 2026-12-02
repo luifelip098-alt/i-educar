@@ -1,0 +1,2608 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Created with Jaspersoft Studio version 6.11.0.final using JasperReports Library version 6.11.0-0c4056ccaa4d25a5a8c45672d2f764ea3498bebb  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="student-sheet" pageWidth="595" pageHeight="842" whenNoDataType="AllSectionsNoDetail" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="468643e2-8586-4135-a09b-e29a6d394fac">
+  <property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+  <parameter name="instituicao" class="java.lang.Integer">
+    <defaultValueExpression>new java.lang.Integer(0)</defaultValueExpression>
+  </parameter>
+  <parameter name="aluno" class="java.lang.Integer">
+    <defaultValueExpression>new java.lang.Integer(0)</defaultValueExpression>
+  </parameter>
+  <parameter name="escola" class="java.lang.Integer">
+    <defaultValueExpression>new java.lang.Integer(0)</defaultValueExpression>
+  </parameter>
+  <parameter name="logo" class="java.lang.String"/>
+  <parameter name="curso" class="java.lang.Integer">
+    <defaultValueExpression>0</defaultValueExpression>
+  </parameter>
+  <parameter name="serie" class="java.lang.Integer">
+    <defaultValueExpression>0</defaultValueExpression>
+  </parameter>
+  <parameter name="turma" class="java.lang.Integer">
+    <defaultValueExpression>0</defaultValueExpression>
+  </parameter>
+  <parameter name="ano" class="java.lang.Integer">
+    <defaultValueExpression>0</defaultValueExpression>
+  </parameter>
+  <parameter name="SUBREPORT_DIR" class="java.lang.String" isForPrompting="false">
+    <defaultValueExpression>""</defaultValueExpression>
+  </parameter>
+  <parameter name="data_emissao" class="java.lang.Integer">
+    <defaultValueExpression>0</defaultValueExpression>
+  </parameter>
+  <parameter name="matricula" class="java.lang.Integer">
+    <defaultValueExpression>0</defaultValueExpression>
+  </parameter>
+  <parameter name="modelo" class="java.lang.String"/>
+  <parameter name="database" class="java.lang.String"/>
+  <parameter name="source" class="java.lang.String"/>
+  <field name="cod_aluno" class="java.lang.Integer"/>
+  <field name="nome_instituicao" class="java.lang.String"/>
+  <field name="nome_secretaria" class="java.lang.String"/>
+  <field name="cidade_instituicao" class="java.lang.String"/>
+  <field name="uf_instituicao" class="java.lang.String"/>
+  <field name="data_atual" class="java.lang.String"/>
+  <field name="hora_atual" class="java.lang.String"/>
+  <field name="aluno" class="java.lang.String"/>
+  <field name="nm_pai" class="java.lang.String"/>
+  <field name="nm_mae" class="java.lang.String"/>
+  <field name="sexo" class="java.lang.String"/>
+  <field name="data_nasc" class="java.lang.String"/>
+  <field name="religiao" class="java.lang.String"/>
+  <field name="nacionalidade" class="java.lang.String"/>
+  <field name="alfabetizado" class="java.lang.String"/>
+  <field name="municipio_nasc" class="java.lang.String"/>
+  <field name="municipio_uf" class="java.lang.String"/>
+  <field name="pais_origem" class="java.lang.String"/>
+  <field name="estado_civil" class="java.lang.String"/>
+  <field name="cpf_mae" class="java.lang.String"/>
+  <field name="cpf_pai" class="java.lang.String"/>
+  <field name="beneficio" class="java.lang.String"/>
+  <field name="numero" class="java.math.BigDecimal"/>
+  <field name="letra" class="java.lang.String"/>
+  <field name="bloco" class="java.lang.String"/>
+  <field name="andar" class="java.math.BigDecimal"/>
+  <field name="apartamento" class="java.math.BigDecimal"/>
+  <field name="complemento" class="java.lang.String"/>
+  <field name="cep" class="java.math.BigDecimal"/>
+  <field name="logradouro" class="java.lang.String"/>
+  <field name="municipio" class="java.lang.String"/>
+  <field name="sigla_uf" class="java.lang.String"/>
+  <field name="bairro" class="java.lang.String"/>
+  <field name="email" class="java.lang.String"/>
+  <field name="fone" class="java.math.BigDecimal"/>
+  <field name="ddd" class="java.math.BigDecimal"/>
+  <field name="fone2" class="java.math.BigDecimal"/>
+  <field name="ddd2" class="java.math.BigDecimal"/>
+  <field name="fone3" class="java.math.BigDecimal"/>
+  <field name="ddd3" class="java.math.BigDecimal"/>
+  <field name="fone_aluno2" class="java.math.BigDecimal"/>
+  <field name="fone_aluno3" class="java.math.BigDecimal"/>
+  <field name="deficiencia" class="java.lang.String"/>
+  <field name="cpf" class="java.lang.String"/>
+  <field name="pis" class="java.math.BigDecimal"/>
+  <field name="rg" class="java.lang.String"/>
+  <field name="data_exp_rg" class="java.sql.Date"/>
+  <field name="sigla_uf_exp_rg" class="java.lang.String"/>
+  <field name="orgao_emissor_rg" class="java.lang.String"/>
+  <field name="num_tit_eleitor" class="java.math.BigDecimal"/>
+  <field name="zona_tit_eleitor" class="java.math.BigDecimal"/>
+  <field name="secao_tit_eleitor" class="java.math.BigDecimal"/>
+  <field name="tipo_cert_civil" class="java.math.BigDecimal"/>
+  <field name="sigla_uf_cert_civil" class="java.lang.String"/>
+  <field name="data_emissao_cert_civil" class="java.lang.String"/>
+  <field name="num_termo" class="java.math.BigDecimal"/>
+  <field name="num_livro" class="java.lang.String"/>
+  <field name="num_folha" class="java.math.BigDecimal"/>
+  <field name="cartorio_cert_civil" class="java.lang.String"/>
+  <field name="certidao_nascimento" class="java.lang.String"/>
+  <field name="nome_responsavel" class="java.lang.String"/>
+  <field name="ocupacao_responsavel" class="java.lang.String"/>
+  <field name="cpf_responsavel" class="java.math.BigDecimal"/>
+  <field name="sexo_responsavel" class="java.lang.String"/>
+  <field name="ddd_responsavel" class="java.math.BigDecimal"/>
+  <field name="fone_responsavel" class="java.math.BigDecimal"/>
+  <field name="email_responsavel" class="java.lang.String"/>
+  <field name="numero_responsavel" class="java.math.BigDecimal"/>
+  <field name="letra_responsavel" class="java.lang.String"/>
+  <field name="bloco_responsavel" class="java.lang.String"/>
+  <field name="andar_responsavel" class="java.math.BigDecimal"/>
+  <field name="apartamento_responsavel" class="java.math.BigDecimal"/>
+  <field name="cep_responsavel" class="java.math.BigDecimal"/>
+  <field name="logradouro_responsavel" class="java.lang.String"/>
+  <field name="municipio_responsavel" class="java.lang.String"/>
+  <field name="sigla_uf_responsavel" class="java.lang.String"/>
+  <field name="bairro_responsavel" class="java.lang.String"/>
+  <field name="foto" class="java.lang.String"/>
+  <field name="existe_foto" class="java.lang.Integer"/>
+  <field name="codigo_sus" class="java.lang.String"/>
+  <field name="alergia_intolerancia" class="java.lang.String"/>
+  <field name="medicamentos_uso_continuo" class="java.lang.String"/>
+  <field name="transferencia_matricula" class="java.lang.Boolean"/>
+  <field name="cod_inep" class="java.lang.Long"/>
+  <field name="seque_fecha" class="java.lang.Integer"/>
+  <field name="ultima_matricula_ano" class="java.lang.Integer"/>
+  <field name="ultima_matricula_serie" class="java.lang.String"/>
+  <field name="ultima_matricula_curso" class="java.lang.String"/>
+  <field name="ultima_matricula_escola" class="java.lang.String"/>
+  <field name="ultima_matricula_turno" class="java.lang.String"/>
+  <field name="atual_matricula_ano" class="java.lang.Integer"/>
+  <field name="atual_matricula_serie" class="java.lang.String"/>
+  <field name="atual_matricula_curso" class="java.lang.String"/>
+  <field name="atual_matricula_turma" class="java.lang.String"/>
+  <field name="atual_matricula_escola" class="java.lang.String"/>
+  <field name="atual_matricula_turno" class="java.lang.String"/>
+  <field name="autorizado_um" class="java.lang.String"/>
+  <field name="autorizado_dois" class="java.lang.String"/>
+  <field name="autorizado_tres" class="java.lang.String"/>
+  <field name="autorizado_quatro" class="java.lang.String"/>
+  <field name="autorizado_cinco" class="java.lang.String"/>
+  <field name="cor_raca" class="java.lang.String"/>
+  <field name="data_nasc_pai" class="java.lang.String"/>
+  <field name="rg_pai" class="java.lang.String"/>
+  <field name="data_nasc_mae" class="java.lang.String"/>
+  <field name="rg_mae" class="java.lang.String"/>
+  <field name="ddd_pai" class="java.math.BigDecimal"/>
+  <field name="telefone_pai" class="java.lang.String"/>
+  <field name="ddd_mae" class="java.math.BigDecimal"/>
+  <field name="telefone_mae" class="java.lang.String"/>
+  <field name="profissao_pai" class="java.lang.String"/>
+  <field name="profissao_mae" class="java.lang.String"/>
+  <field name="transporte_aluno" class="java.lang.String"/>
+  <field name="data_matricula" class="java.lang.String"/>
+  <background>
+    <band splitType="Stretch"/>
+  </background>
+  <title>
+    <band height="61" splitType="Prevent">
+      <image scaleImage="RetainShape" isUsingCache="true" onErrorType="Blank">
+        <reportElement x="0" y="0" width="64" height="42" uuid="af9a5773-c2d4-446c-890e-0c5a395a1f99"/>
+        <imageExpression>$P{logo}</imageExpression>
+      </image>
+      <textField isBlankWhenNull="true">
+        <reportElement x="71" y="0" width="484" height="20" uuid="6ba10ee4-105b-40e2-8d80-f2f4f5ef2694"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="13" isBold="true"/>
+        </textElement>
+        <textFieldExpression>$F{nome_instituicao}</textFieldExpression>
+      </textField>
+      <textField isBlankWhenNull="true">
+        <reportElement x="71" y="20" width="484" height="19" uuid="1092c5f2-9b4f-4bbc-8ec4-ea546e643c90"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="11" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{nome_secretaria}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement mode="Opaque" x="0" y="42" width="455" height="19" forecolor="#FFFFFF" backcolor="#000000" uuid="d6e75790-2f1c-46b0-bfbb-e6757fd04044"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="13" isBold="true"/>
+        </textElement>
+        <text>FICHA DE RENOVAÇÃO DE MATRÍCULA</text>
+      </staticText>
+      <staticText>
+        <reportElement mode="Opaque" x="455" y="42" width="43" height="19" forecolor="#FFFFFF" backcolor="#000000" uuid="6b8230ef-d59a-4a0a-97c6-27dd83e96e06"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="true"/>
+        </textElement>
+        <text>ANO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="498" y="42" width="57" height="19" backcolor="#FFFFFF" uuid="2cdf2c03-2468-49f7-895e-23182c04ad47"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="true"/>
+        </textElement>
+        <textFieldExpression>$P{ano}</textFieldExpression>
+      </textField>
+    </band>
+  </title>
+  <detail>
+    <band height="704" splitType="Stretch">
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="0" width="555" height="110" backcolor="#DCE6F1" uuid="e1931ae7-15b8-42d1-9964-0a822cdb03cb"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="5" width="180" height="14" backcolor="#DCE6F1" uuid="e1f1cf7d-cd95-4d9f-a043-3f30783ed0d5"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>BLOCO 1 - RENOVAÇÃO DE MATRÍCULA</text>
+      </staticText>
+      <staticText>
+        <reportElement x="6" y="23" width="445" height="12" uuid="d5de530e-f760-4e12-aeee-5fc00ff52032"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME DA ESCOLA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="6" y="35" width="445" height="15" backcolor="#FFFFFF" uuid="a99a5ad6-255e-447c-a554-bcb8bc08d77d"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_escola}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="456" y="23" width="93" height="12" uuid="9845d6a1-a564-4c02-aaa4-32413915d242"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <text>DATA DA RENOVAÇÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="456" y="35" width="93" height="15" backcolor="#FFFFFF" uuid="2355c138-12cf-4532-972d-1106b8893246"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_matricula}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="6" y="52" width="390" height="12" uuid="d79af01d-3530-4123-8656-1a6b41a3fd1b"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME COMPLETO DO(A) ALUNO(A)</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="6" y="64" width="390" height="15" backcolor="#FFFFFF" uuid="453aa36d-e0c6-411f-85a5-f6b6bce6edba"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{aluno}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="401" y="52" width="148" height="12" uuid="30e60761-821a-408b-82b7-9ec16ae0acba"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.2" isBold="false"/>
+        </textElement>
+        <text>CÓDIGO INEP - EDUCACENSO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="401" y="64" width="148" height="15" backcolor="#FFFFFF" uuid="d2a70c4a-f396-4685-8f7e-b4242d0582c7"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.2" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cod_inep}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="6" y="81" width="130" height="12" uuid="367e6df6-dbfb-4d2d-89c9-3441369dba2a"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <text>SEGMENTO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="6" y="93" width="130" height="15" backcolor="#FFFFFF" uuid="322783c3-3fbe-4ca9-b2ff-773e05e2027a"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_curso}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="141" y="81" width="115" height="12" uuid="cae758aa-07d9-43ff-8b5a-f5f5728ab99a"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.4" isBold="false"/>
+        </textElement>
+        <text>ANO DE ESCOLARIZAÇÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="141" y="93" width="115" height="15" backcolor="#FFFFFF" uuid="31cb4257-6d01-456b-802c-fcc08b9379a9"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.4" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_serie}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="261" y="81" width="110" height="12" uuid="9862df7e-a66f-41d1-9caa-026e0eee2ccf"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TURMA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="261" y="93" width="110" height="15" backcolor="#FFFFFF" uuid="a573af47-a7ef-4a9e-a18d-b9d83b1a3a62"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_turma}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="376" y="81" width="173" height="12" uuid="07d0eb9e-9f47-4498-8fdb-24a0253cd8ec"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <text>TURNO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="376" y="93" width="173" height="15" backcolor="#FFFFFF" uuid="ebec6706-a6ec-4b4d-9033-7fec686f6b4b"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_turno}</textFieldExpression>
+      </textField>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="115" width="555" height="224" backcolor="#DCE6F1" uuid="1be0e71a-a852-416d-adff-efb5dcfc4dcc"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="120" width="139" height="12" backcolor="#DCE6F1" uuid="91e0e38b-7d52-4cdc-abad-0576b6ccb5a8"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>BLOCO 2 - DADOS PESSOAIS</text>
+      </staticText>
+      <staticText>
+        <reportElement x="8" y="139" width="28" height="12" uuid="4f643a81-c55c-4023-a768-52e758e9cac6"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <text>SEXO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="38" y="138" width="22" height="15" backcolor="#FFFFFF" uuid="2e154b86-c9d0-4816-b94e-a96f8b1b8f5a"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <textFieldExpression>$F{sexo} != null &amp;&amp; $F{sexo}.toUpperCase().startsWith("M") ? "X" : ""</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="41" y="153" width="16" height="10" uuid="dcec3810-7281-4a62-8846-c2a3a005b886"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="true"/>
+        </textElement>
+        <text>M</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="63" y="138" width="22" height="15" backcolor="#FFFFFF" uuid="ba52b3ce-f8a8-4472-a394-3928ef0e593e"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <textFieldExpression>$F{sexo} != null &amp;&amp; $F{sexo}.toUpperCase().startsWith("F") ? "X" : ""</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="66" y="153" width="16" height="10" uuid="303acded-690c-4450-a55d-47cee1bb57b2"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="true"/>
+        </textElement>
+        <text>F</text>
+      </staticText>
+      <staticText>
+        <reportElement x="92" y="132" width="105" height="12" uuid="1a1b9b6f-3cd3-4f4c-afb3-ed5569b79379"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>ESTADO CIVIL</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="92" y="144" width="105" height="15" backcolor="#FFFFFF" uuid="7f82e0dc-5fd6-4dcd-a371-6c617d121aa6"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{estado_civil}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="202" y="132" width="195" height="12" uuid="d3f1def3-3299-42a4-912b-7d76e692217b"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NATURALIDADE</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="202" y="144" width="195" height="15" backcolor="#FFFFFF" uuid="d0249955-6b00-4372-ab4a-959f09f7b008"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{municipio_nasc}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="402" y="132" width="55" height="12" uuid="85059b8b-40db-4ba4-8865-b0de8191b335"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>UF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="402" y="144" width="55" height="15" backcolor="#FFFFFF" uuid="c33c039c-89d4-4f21-8579-0ee86826db57"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{municipio_uf}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="462" y="132" width="87" height="12" uuid="1194a55c-6cac-43a8-b592-d48ea2eb8bc3"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6" isBold="false"/>
+        </textElement>
+        <text>DATA DE NASCIMENTO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="462" y="144" width="87" height="15" backcolor="#FFFFFF" uuid="f7e4ec4d-13a4-4c0f-81c2-8ed5ed352ab5"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_nasc}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="164" width="180" height="12" uuid="ba444965-9e5a-4430-baa3-685fbccea9b5"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>COR / RAÇA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="176" width="180" height="15" backcolor="#FFFFFF" uuid="dcca169d-1e19-44e6-9751-3a63f65cba19"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cor_raca}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="193" y="164" width="356" height="12" uuid="ed84ca60-c53a-45fd-afc2-ce86dac59789"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>O(A) ALUNO(A) MORA COM</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="193" y="176" width="356" height="15" backcolor="#FFFFFF" uuid="894e3303-6011-445f-af9e-e705b67197c9"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement x="8" y="196" width="330" height="12" uuid="992204d0-7b5f-45cb-9500-b96e25ec9cf1"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME COMPLETO DA MÃE</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="208" width="330" height="15" backcolor="#FFFFFF" uuid="a1418737-dd2a-4d27-8f04-ab385b791cd6"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{nm_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="343" y="196" width="96" height="12" uuid="b2123b0e-5101-4907-aee5-5b45640d0c06"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>RG</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="343" y="208" width="96" height="15" backcolor="#FFFFFF" uuid="56a305b3-4dcc-4c6b-9b3c-014034be80ff"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{rg_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="444" y="196" width="105" height="12" uuid="fb5b9f31-9f7a-483d-a0c8-3f02dd061eba"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CPF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="444" y="208" width="105" height="15" backcolor="#FFFFFF" uuid="dd65730a-1059-4c80-a97f-de4b4712fa5b"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cpf_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="228" width="120" height="12" uuid="d90b97dd-61e0-4a80-b52e-9a792b473553"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>DATA NASCIMENTO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="240" width="120" height="15" backcolor="#FFFFFF" uuid="c5683307-993e-4300-b652-285507290446"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_nasc_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="133" y="228" width="195" height="12" uuid="3ca6766a-8b46-4da0-bf08-c52ec2bbb149"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>PROFISSÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="133" y="240" width="195" height="15" backcolor="#FFFFFF" uuid="dac19084-52ac-4c38-9712-84b9bc43371f"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{profissao_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="333" y="228" width="216" height="12" uuid="d5e380f5-c450-4faf-b0aa-a80188c52393"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TELEFONE</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="333" y="240" width="216" height="15" backcolor="#FFFFFF" uuid="d4ffaf48-38ef-4ad6-9270-de281ad6b68a"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>($F{ddd_mae} == null ? "" : "("+$F{ddd_mae}+") " ) + ($F{telefone_mae} == null ? "" : $F{telefone_mae})</textFieldExpression>
+      </textField>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="344" width="555" height="220" backcolor="#DCE6F1" uuid="37de5f3a-8505-49d6-aaa3-38f02beeeda3"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="349" width="92" height="14" backcolor="#DCE6F1" uuid="aa04d179-6cae-4aec-92c8-06f283e44ab9"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>BLOCO 3 - SAÚDE</text>
+      </staticText>
+      <staticText>
+        <reportElement x="8" y="368" width="430" height="13" uuid="6db40d5c-2791-4cd2-925d-f6f06e24a051"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="true"/>
+        </textElement>
+        <text>ALUNO(A) COM DEFICIÊNCIA, TRANSTORNO DO ESPECTRO AUTISTA OU ALTAS HABILIDADES</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="442" y="367" width="28" height="15" backcolor="#FFFFFF" uuid="6b2419a5-a94d-444d-9f11-fc3fef20e918"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <textFieldExpression>$F{deficiencia} != null &amp;&amp; !$F{deficiencia}.trim().isEmpty() ? "S" : ""</textFieldExpression>
+      </textField>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="472" y="367" width="28" height="15" backcolor="#FFFFFF" uuid="5a60ac18-41bf-444c-9ee5-2ba358d0c9e2"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <textFieldExpression>$F{deficiencia} == null || $F{deficiencia}.trim().isEmpty() ? "N" : ""</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="387" width="541" height="12" uuid="3afc5d70-ce8b-4f07-b260-bc76f0a06a85"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TIPO / DESCRIÇÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="399" width="541" height="28" backcolor="#FFFFFF" uuid="b70c7c0d-ac1b-40d7-801b-f9f338c9014b"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{deficiencia}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="430" width="535" height="12" uuid="51cb731a-516e-45a5-bbb3-779927ea627f"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <text>ATENDIMENTO EDUCACIONAL ESPECIALIZADO OU EQUIPE MULTIFUNCIONAL</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="8" y="443" width="541" height="18" backcolor="#FFFFFF" uuid="731593a8-e98b-41f0-bb33-278c17061079"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement x="8" y="465" width="90" height="12" uuid="fec20bd3-771f-474a-b244-40b29bd60fff"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>GRUPO SANGUÍNEO</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="8" y="477" width="90" height="15" backcolor="#FFFFFF" uuid="54c2494c-04b1-4ebb-9d4c-3248b9a344ea"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement x="103" y="465" width="200" height="12" uuid="3e562aa3-cb0b-4573-89a1-6971630a91cf"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>Nº DO CARTÃO DO SUS</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="103" y="477" width="200" height="15" backcolor="#FFFFFF" uuid="63624d20-dced-4426-87bd-50d9af7b9196"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{codigo_sus}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="308" y="465" width="241" height="12" uuid="32deb9ef-370d-48cb-909a-68c8654a01a5"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>ALERGIA / INTOLERÂNCIA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="308" y="477" width="241" height="15" backcolor="#FFFFFF" uuid="c2b75863-3d26-4ab2-a465-fd09dcdc0f63"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{alergia_intolerancia}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="497" width="541" height="12" uuid="69320978-623d-4dc7-9454-5a669fa5080e"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>MEDICAMENTOS DE USO CONTÍNUO</text>
+      </staticText>
+      <textField isBlankWhenNull="true" isStretchWithOverflow="true">
+        <reportElement mode="Opaque" x="8" y="509" width="541" height="24" backcolor="#FFFFFF" uuid="9cdfd980-1567-4a3e-bc09-cbeb128ec1dd"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{medicamentos_uso_continuo}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="540" width="535" height="12" uuid="0e6bb1c8-a902-4ec4-ad55-fc011cdf6c8d"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <text>OUTRAS INFORMAÇÕES DE SAÚDE: _________________________________________________</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="569" width="555" height="130" backcolor="#DCE6F1" uuid="a1a0bfb5-50f4-4cee-9b79-c47471511713"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="574" width="206" height="14" backcolor="#DCE6F1" uuid="77958e01-ec7e-4b96-b708-be4c02b7e5b5"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>BLOCO 4 - DOCUMENTAÇÃO DO(A) ALUNO(A)</text>
+      </staticText>
+      <staticText>
+        <reportElement x="8" y="593" width="260" height="12" uuid="89f2b77c-f150-430d-aec0-3e0516bff1f2"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CERTIDÃO / Nº</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="605" width="260" height="15" backcolor="#FFFFFF" uuid="ea6bb9da-e679-4d74-91bd-f1077f025db2"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.5" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{certidao_nascimento}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="273" y="593" width="65" height="12" uuid="a9e1f762-5040-4d1d-adfb-942cb34c9d93"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.5" isBold="false"/>
+        </textElement>
+        <text>Nº DO TERMO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="273" y="605" width="65" height="15" backcolor="#FFFFFF" uuid="b837cd0c-88cb-4cbb-9be4-73a444a22350"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{certidao_nascimento} != null &amp;&amp; $F{certidao_nascimento}.replaceAll("\\D", "").length() == 32 ? $F{certidao_nascimento}.replaceAll("\\D", "").substring(23, 30) : ($F{num_termo} == null ? "" : $F{num_termo}.toPlainString())</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="343" y="593" width="45" height="12" uuid="c0ba334f-86d1-4809-80f6-090030320370"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>FOLHA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="343" y="605" width="45" height="15" backcolor="#FFFFFF" uuid="9fd3ca3e-bb7e-4ef5-9b99-65c0f5458592"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{certidao_nascimento} != null &amp;&amp; $F{certidao_nascimento}.replaceAll("\\D", "").length() == 32 ? $F{certidao_nascimento}.replaceAll("\\D", "").substring(20, 23) : ($F{num_folha} == null ? "" : $F{num_folha}.toPlainString())</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="393" y="593" width="50" height="12" uuid="408c0ef7-02af-48c3-8f34-67a0f4609de4"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>LIVRO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="393" y="605" width="50" height="15" backcolor="#FFFFFF" uuid="98a20dd1-6176-4e7a-a424-81eabc213343"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{certidao_nascimento} != null &amp;&amp; $F{certidao_nascimento}.replaceAll("\\D", "").length() == 32 ? $F{certidao_nascimento}.replaceAll("\\D", "").substring(15, 20) : ($F{num_livro} == null ? "" : $F{num_livro})</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="448" y="593" width="101" height="12" uuid="b5bc15b1-e02e-4ba9-9252-23069f17ec3e"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>DATA DE EMISSÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="448" y="605" width="101" height="15" backcolor="#FFFFFF" uuid="8cd61af3-0971-4d40-97c1-284db99c4375"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_emissao_cert_civil}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="625" width="345" height="12" uuid="b9422f9e-c8f3-41c5-aa76-21d918806080"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME DO CARTÓRIO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="637" width="345" height="15" backcolor="#FFFFFF" uuid="45d92222-273c-46eb-9a1f-222f006e6eda"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cartorio_cert_civil}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="358" y="625" width="80" height="12" uuid="911883e3-14f8-4d63-835d-84960d80a0c8"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>UF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="358" y="637" width="80" height="15" backcolor="#FFFFFF" uuid="3b344cb4-a99b-470c-a5d0-f448e6c31f4e"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{sigla_uf_cert_civil}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="443" y="625" width="106" height="12" uuid="d0cc9f3f-7fa5-4b91-99d9-df176e5a2414"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NIS</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="443" y="637" width="106" height="15" backcolor="#FFFFFF" uuid="69ab5e72-7848-40a9-90a5-44de24ae7d1f"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{pis} == null ? "" : $F{pis}.toString()</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="657" width="130" height="12" uuid="b3936915-9ad5-4a73-9145-ac95a7c597a8"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>RG</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="669" width="130" height="15" backcolor="#FFFFFF" uuid="04cb377b-a855-4622-8ba7-029b34e2abb8"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{rg}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="143" y="657" width="120" height="12" uuid="fd4131f0-9250-4f7d-9698-3ca0d5862707"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>DATA DE EMISSÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true" pattern="dd/MM/yyyy">
+        <reportElement mode="Opaque" x="143" y="669" width="120" height="15" backcolor="#FFFFFF" uuid="dc89820b-e2f6-4b84-9d05-f8e2a7e8683e"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_exp_rg}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="268" y="657" width="145" height="12" uuid="60ca7cd6-6a00-45c3-87b8-e74de4fbf58f"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>ÓRGÃO EMISSOR / UF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="268" y="669" width="145" height="15" backcolor="#FFFFFF" uuid="b0fd17a4-b60a-43af-a7eb-a5ff78043d2d"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>($F{orgao_emissor_rg} == null ? "" : $F{orgao_emissor_rg}) + ($F{sigla_uf_exp_rg} == null ? "" : " / "+$F{sigla_uf_exp_rg})</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="418" y="657" width="131" height="12" uuid="fac22360-24a6-4600-a105-b821608f7be3"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CPF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="418" y="669" width="131" height="15" backcolor="#FFFFFF" uuid="644becb7-477e-40b2-be42-7327177f2bed"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cpf}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="260" width="330" height="12" uuid="74585a4d-bd59-4112-8393-ef2c01258e29"/>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <text>NOME COMPLETO DO PAI</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement x="8" y="272" width="330" height="15" uuid="27aaf925-7539-4989-99e5-38e34b58eacb" mode="Opaque" backcolor="#FFFFFF"/>
+        <box>
+          <pen lineWidth="0.6"/>
+        </box>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <textFieldExpression class="java.lang.String">$F{nm_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="343" y="260" width="96" height="12" uuid="ecc77974-478a-4c2c-9d81-9a51f2cf7dea"/>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <text>RG</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement x="343" y="272" width="96" height="15" uuid="a2c9fe6f-a2eb-4f2e-95c8-88c8b2071a88" mode="Opaque" backcolor="#FFFFFF"/>
+        <box>
+          <pen lineWidth="0.6"/>
+        </box>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <textFieldExpression class="java.lang.String">$F{rg_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="444" y="260" width="105" height="12" uuid="2bc67ba6-ecaf-4ede-a456-dbbf7d6fc900"/>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <text>CPF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement x="444" y="272" width="105" height="15" uuid="6cea8a4f-318c-40cf-9d28-464e1cca51b1" mode="Opaque" backcolor="#FFFFFF"/>
+        <box>
+          <pen lineWidth="0.6"/>
+        </box>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <textFieldExpression class="java.lang.String">$F{cpf_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="292" width="120" height="12" uuid="35614621-4ab1-4805-8b00-3fedce593a69"/>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <text>DATA NASCIMENTO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement x="8" y="304" width="120" height="15" uuid="3bfba188-a64e-47ec-a76f-208423a353ed" mode="Opaque" backcolor="#FFFFFF"/>
+        <box>
+          <pen lineWidth="0.6"/>
+        </box>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <textFieldExpression class="java.lang.String">$F{data_nasc_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="133" y="292" width="195" height="12" uuid="f98a5690-2259-44b7-828e-8b3081df71d8"/>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <text>PROFISSÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement x="133" y="304" width="195" height="15" uuid="b0f2d991-c5de-4723-9cfd-026d42dbb1e5" mode="Opaque" backcolor="#FFFFFF"/>
+        <box>
+          <pen lineWidth="0.6"/>
+        </box>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <textFieldExpression class="java.lang.String">$F{profissao_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="333" y="292" width="216" height="12" uuid="1dda52b8-b3d2-4a89-ac6e-0a5d2f96b663"/>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <text>TELEFONE</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement x="333" y="304" width="216" height="15" uuid="1c16c064-8f5c-449d-ab41-387885f897ee" mode="Opaque" backcolor="#FFFFFF"/>
+        <box>
+          <pen lineWidth="0.6"/>
+        </box>
+        <textElement verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/>
+        </textElement>
+        <textFieldExpression class="java.lang.String">($F{ddd_pai} == null ? "" : "("+$F{ddd_pai}+") " ) + ($F{telefone_pai} == null ? "" : $F{telefone_pai})</textFieldExpression>
+      </textField>
+    <break type="Page"><reportElement x="0" y="703" width="1" height="1" uuid="479020af-99eb-4d34-8ad1-8e9559281129"/></break></band>
+    <band height="762" splitType="Stretch">
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="0" width="555" height="137" backcolor="#DCE6F1" uuid="9d3e5606-c566-4654-b7d5-e6d2a87b8711"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="5" width="108" height="14" backcolor="#DCE6F1" uuid="82c7fc16-3e8b-4a24-9011-e9cd2339b932"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>BLOCO 5 - ENDEREÇO</text>
+      </staticText>
+      <staticText>
+        <reportElement x="8" y="24" width="450" height="12" uuid="7c4434f5-fbc7-4ac6-a755-3e16747f6f0d"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>RUA / AVENIDA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="36" width="450" height="15" backcolor="#FFFFFF" uuid="8dcd5207-8db4-4f1e-9110-16d6924edcfe"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{logradouro}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="463" y="24" width="86" height="12" uuid="7532ffaa-974a-4d75-ad90-f870e4e7190b"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>Nº</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="463" y="36" width="86" height="15" backcolor="#FFFFFF" uuid="6c162f76-dd8a-471f-b885-a38efd361b7b"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{numero}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="56" width="541" height="12" uuid="59fdcede-a8dd-4d9d-b3f2-554ea6eb4b87"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>COMPLEMENTO DO ENDEREÇO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="68" width="541" height="15" backcolor="#FFFFFF" uuid="9b5d4605-d73b-4f5c-a9e3-4629ba37dce9"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{complemento}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="88" width="265" height="12" uuid="f0476ee2-39e1-4765-b866-91d892d9dc89"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>BAIRRO / DISTRITO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="100" width="265" height="15" backcolor="#FFFFFF" uuid="7ba4fe3d-e2c0-42f1-a0e2-ab5da088ec08"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{bairro}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="278" y="88" width="140" height="12" uuid="23158925-9b95-489e-afe2-51b0b0c6ee28"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>MUNICÍPIO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="278" y="100" width="140" height="15" backcolor="#FFFFFF" uuid="a12db0e1-1ab4-408f-9829-1a80b16284be"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{municipio}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="423" y="88" width="50" height="12" uuid="f70e79fa-0b06-4bd5-a57c-c03b240b3df4"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>UF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="423" y="100" width="50" height="15" backcolor="#FFFFFF" uuid="0cdf8c2e-2e94-4644-b401-d0a23f34c539"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{sigla_uf}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="478" y="88" width="71" height="12" uuid="36ea51a3-87e6-45d2-8ef4-0e27a66edc14"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CEP</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="478" y="100" width="71" height="15" backcolor="#FFFFFF" uuid="bfbea290-de5e-420f-a74c-cb54a56f2e91"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cep}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="123" width="82" height="12" uuid="e234eb08-fcc3-4095-bc9c-c99cd9591954"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="true"/>
+        </textElement>
+        <text>CONTATOS:</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="89" y="121" width="230" height="15" backcolor="#FFFFFF" uuid="f6c42221-f754-406a-9d97-bdc0d118f28c"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <textFieldExpression>($F{ddd} == null ? "" : "("+$F{ddd}+") " ) + ($F{fone} == null ? "" : $F{fone}.toString())</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="326" y="123" width="118" height="12" uuid="f6342b62-a8e3-43a1-aa22-a342339001e3"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <text>TRANSPORTE ESCOLAR:</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="445" y="121" width="104" height="15" backcolor="#FFFFFF" uuid="c1432f61-d82d-4d1b-9af8-c0d4b7d04a37"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{transporte_aluno}</textFieldExpression>
+      </textField>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="140" width="555" height="90" backcolor="#DCE6F1" uuid="451ddbba-5d0c-418e-aa77-6373894b8f48"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="145" width="274" height="14" backcolor="#DCE6F1" uuid="d54a4d79-5e6b-4075-bf15-fdea2d1f36fc"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>BLOCO 6 - PROGRAMAS SOCIAIS RECEBIDOS PELA FAMÍLIA</text>
+      </staticText>
+      <staticText>
+        <reportElement x="8" y="164" width="240" height="12" uuid="02355bc8-081f-494f-a426-3330a729f422"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>BENEFÍCIO(S)</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="176" width="240" height="15" backcolor="#FFFFFF" uuid="88b0deb2-c4c7-479e-8e15-89c74f02fbcf"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{beneficio} == null ? "" : $F{beneficio}.replaceAll(" &lt;br&gt; ", ", ")</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="253" y="164" width="296" height="12" uuid="56be282f-0aaa-46b3-b28f-da0472758506"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME COMPLETO DO(A) BENEFICIÁRIO(A)</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="253" y="176" width="296" height="15" backcolor="#FFFFFF" uuid="611fb889-9f76-4327-9869-468a8bd278e2"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{nome_responsavel}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="196" width="265" height="12" uuid="1d6f6e26-df2a-42d0-bd27-7622f5de1747"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>GRAU DE PARENTESCO COM O(A) ALUNO(A)</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="8" y="208" width="265" height="15" backcolor="#FFFFFF" uuid="6604f7c0-8974-468c-b3ce-b96bc4113361"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement x="278" y="196" width="271" height="12" uuid="57f1f9cf-3a87-4c2e-8853-deccefb4df0f"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>OUTROS BENEFÍCIOS</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="278" y="208" width="271" height="15" backcolor="#FFFFFF" uuid="f46f47ad-60ed-470a-9b90-6f5e2683f975"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="235" width="555" height="165" backcolor="#DCE6F1" uuid="78439397-eb6a-4280-a032-232242e4df39"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="240" width="196" height="14" backcolor="#DCE6F1" uuid="18e02176-b1e6-4ef9-acd8-7a199fa869d9"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>BLOCO 7 - TERMO DE RESPONSABILIDADE</text>
+      </staticText>
+      <staticText>
+        <reportElement x="12" y="266" width="32" height="13" uuid="bd678b06-6cf1-45b6-9bf3-d541acd391c1"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>EU,</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="45" y="263" width="370" height="18" backcolor="#FFFFFF" uuid="b134820f-d415-42a8-88cb-1b67379db57c"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{nome_responsavel}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="420" y="266" width="125" height="13" uuid="9dfe7ce7-6be5-4f63-bcc2-c2b8a2cfa1b6"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>RESPONSÁVEL PELO(A)</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="12" y="286" width="260" height="18" backcolor="#FFFFFF" uuid="0c3ed17f-86c9-4225-8400-e8897ddb5977"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{aluno}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="277" y="289" width="268" height="13" uuid="bbe10dd4-ba37-4d82-8891-171048023d6e"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>MATRICULADO(A) NESTA UNIDADE ESCOLAR,</text>
+      </staticText>
+      <staticText>
+        <reportElement x="12" y="311" width="531" height="58" uuid="df1faa0b-eb38-4dcd-bfce-2ccd5ed01769"/>
+        <textElement textAlignment="Left" verticalAlignment="Top">
+          <font fontName="DejaVu Sans" size="7.7" isBold="false"/>
+        </textElement>
+        <text>COMPROMETO-ME EM ACEITAR AS NORMAS E REGRAS ESTABELECIDAS POR ESTA UNIDADE E PELO SISTEMA MUNICIPAL DE ENSINO, CONFORME REGIMENTO INTERNO E LEGISLAÇÃO NACIONAL EM VIGÊNCIA, RESPONSABILIZANDO-ME PELA REPARAÇÃO DE DANOS OU PREJUÍZOS EVENTUALMENTE CAUSADOS DURANTE A PERMANÊNCIA DO(A) ALUNO(A) NA UNIDADE ESCOLAR.</text>
+      </staticText>
+      <line>
+        <reportElement x="105" y="378" width="345" height="1" uuid="bf4f0279-8b5f-4932-ae25-92cbaec47d82"/>
+        <graphicElement>
+          <pen lineWidth="0.6"/>
+        </graphicElement>
+      </line>
+      <staticText>
+        <reportElement x="105" y="380" width="345" height="13" uuid="30ce3ee3-7571-4d1b-b8d4-b0d2c304f1f0"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>ASSINATURA DO(A) ALUNO(A) OU RESPONSÁVEL</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="405" width="555" height="230" backcolor="#DCE6F1" uuid="4771f7f4-54d1-40f9-b8aa-99d863a32a70"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="410" width="118" height="14" backcolor="#DCE6F1" uuid="20b86f10-f619-47eb-837b-f6526c0caa89"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>BLOCO 8 - OBSERVAÇÃO</text>
+      </staticText>
+      <line>
+        <reportElement x="12" y="438" width="531" height="1" uuid="62ec3ab2-3a30-48c2-8258-dbfbb4662260"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="456" width="531" height="1" uuid="c7b5d481-9007-483e-b09e-24a767ab9928"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="474" width="531" height="1" uuid="dad15d0c-b67e-48a6-a75f-08386deccb8c"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="492" width="531" height="1" uuid="4122967f-7109-4b3b-b186-bed5794856f3"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="510" width="531" height="1" uuid="8434d624-dd78-4b4d-b4a0-168b528fb30a"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="528" width="531" height="1" uuid="6aff6b97-43a9-44d4-8d72-3e8fa8b06ec6"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="546" width="531" height="1" uuid="7690a1a7-8550-4a8e-8a1e-e046c5226f3d"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="564" width="531" height="1" uuid="a85796d0-d2a8-4ff1-b08e-88d4ee8b67b0"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="582" width="531" height="1" uuid="c8026638-ef4e-4f9a-84e6-90e6f9e8d83e"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="600" width="531" height="1" uuid="c596900d-7e6f-4b6d-9651-34c099e8d69d"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="12" y="618" width="531" height="1" uuid="767fad7c-59dc-4c53-9a15-918b0ab8fc57"/>
+        <graphicElement>
+          <pen lineWidth="0.4"/>
+        </graphicElement>
+      </line>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="640" width="555" height="45" backcolor="#DCE6F1" uuid="b4af15d5-dc0e-472e-abf2-33d62a30486d"/>
+        <graphicElement>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement x="8" y="646" width="539" height="12" uuid="d7f7fca4-d558-4182-b5d1-11ed5e50bc33"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="true"/>
+        </textElement>
+        <text>ASSINATURA DO(A) RESPONSÁVEL POR EFETUAR A MATRÍCULA (NÃO RUBRICAR)</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="8" y="661" width="539" height="17" backcolor="#FFFFFF" uuid="24392439-6826-4fd3-9ccc-5f18e4fd945a"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <line>
+        <reportElement x="0" y="692" width="555" height="1" uuid="807505f2-32cd-4550-b3ed-9185643c776c"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineStyle="Dashed"/>
+        </graphicElement>
+      </line>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="702" width="555" height="58" backcolor="#DCE6F1" uuid="c142a173-73b4-431a-88cc-2c9df189df94"/>
+        <graphicElement>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement x="8" y="706" width="390" height="12" uuid="cee69526-c1a4-4c4b-bb42-8213460f5858"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME DO(A) ALUNO(A)</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="718" width="390" height="13" backcolor="#FFFFFF" uuid="0f8431e6-d26e-40ce-a9b7-0e9c141fe0bd"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{aluno}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="403" y="706" width="144" height="12" uuid="8c9da70b-6026-4b80-928c-dbe7f43ebe1e"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <text>ANO DE ESCOLARIZAÇÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="403" y="718" width="144" height="13" backcolor="#FFFFFF" uuid="6de35e34-163d-48d2-b145-7a114eccf435"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_serie}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="733" width="390" height="12" uuid="8bdc632e-84a8-4ceb-9ce5-3c0dd490d79a"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME DA ESCOLA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="745" width="390" height="13" backcolor="#FFFFFF" uuid="4792f848-5e70-4174-86c2-680ecb6ca5f4"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_escola}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="403" y="733" width="144" height="12" uuid="7cec61da-22af-4fa3-99ea-828c96be3c19"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TURNO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="403" y="745" width="144" height="13" backcolor="#FFFFFF" uuid="cad9f9cb-6272-4581-9c34-264fde23dcf6"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_turno}</textFieldExpression>
+      </textField>
+      <break>
+        <reportElement x="0" y="761" width="1" height="1" uuid="bb8482de-b39a-4cc0-972b-7487447d6555"/>
+      </break>
+    </band>
+    <band height="750" splitType="Prevent">
+      <image scaleImage="RetainShape" isUsingCache="true" onErrorType="Blank">
+        <reportElement x="0" y="0" width="64" height="42" uuid="72234c7d-f5fc-4ae5-9a8f-2ff9b4c5eb57"/>
+        <imageExpression>$P{logo}</imageExpression>
+      </image>
+      <textField isBlankWhenNull="true">
+        <reportElement x="71" y="0" width="484" height="19" uuid="5c6fcc9a-b9c5-4764-8512-ca501f2690cd"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="12" isBold="true"/>
+        </textElement>
+        <textFieldExpression>$F{nome_instituicao}</textFieldExpression>
+      </textField>
+      <textField isBlankWhenNull="true">
+        <reportElement x="71" y="19" width="484" height="18" uuid="d454beff-22f6-40d8-8d9e-22abf836b107"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{nome_secretaria}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement mode="Opaque" x="0" y="42" width="455" height="19" forecolor="#FFFFFF" backcolor="#000000" uuid="e04e64ed-7f01-4452-91fa-9cd963f8e3b5"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="12" isBold="true"/>
+        </textElement>
+        <text>COMPROVANTE DE RENOVAÇÃO DE MATRÍCULA</text>
+      </staticText>
+      <staticText>
+        <reportElement mode="Opaque" x="455" y="42" width="43" height="19" forecolor="#FFFFFF" backcolor="#000000" uuid="2b53d396-86df-4114-9493-b3dfb80a9d87"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="9" isBold="true"/>
+        </textElement>
+        <text>ANO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="498" y="42" width="57" height="19" backcolor="#FFFFFF" uuid="43cbfa99-f2fb-4dfa-ace5-ea5b74fc000a"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="9" isBold="true"/>
+        </textElement>
+        <textFieldExpression>$P{ano}</textFieldExpression>
+      </textField>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="68" width="555" height="150" backcolor="#DCE6F1" uuid="9cd32e24-dd70-4446-8c8d-c5296496e572"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="73" width="175" height="14" backcolor="#DCE6F1" uuid="eb58800f-16dc-45e8-93fa-6660bc429b01"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>DADOS DO(A) ALUNO(A) E ENDEREÇO</text>
+      </staticText>
+      <staticText>
+        <reportElement x="8" y="92" width="541" height="12" uuid="23f3aa62-60ff-4e78-bdc5-0fc8cd82f478"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME DA ESCOLA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="104" width="541" height="14" backcolor="#FFFFFF" uuid="0cf24ea2-5858-4104-8075-2330d51400ce"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_escola}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="121" width="455" height="12" uuid="265d9641-faf1-4fb9-8059-622807647109"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME COMPLETO DO(A) ALUNO(A)</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="133" width="455" height="14" backcolor="#FFFFFF" uuid="b0c8353b-d246-428b-99f7-b6a6d30e3481"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{aluno}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="468" y="121" width="81" height="12" uuid="2eea0716-2c56-41ee-8a08-665e377b9a53"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CÓDIGO INEP</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="468" y="133" width="81" height="14" backcolor="#FFFFFF" uuid="f4b8404d-6559-4841-9173-d589545eac30"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cod_inep}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="150" width="430" height="12" uuid="e38153b1-7b92-42f2-a6ad-546f744d51cd"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>RUA / AVENIDA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="162" width="430" height="14" backcolor="#FFFFFF" uuid="3b297e10-98bc-42c0-81ba-d6947605139c"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{logradouro}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="443" y="150" width="106" height="12" uuid="89b369e0-bd8a-4ae4-b416-4f4cb5ab2323"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>Nº</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="443" y="162" width="106" height="14" backcolor="#FFFFFF" uuid="9ddb1007-1e49-4a0f-af98-4c64764ab03d"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{numero}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="179" width="210" height="12" uuid="87f24b51-ac84-4da3-9bd3-367d3df86fa8"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>BAIRRO / DISTRITO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="191" width="210" height="14" backcolor="#FFFFFF" uuid="e0b9c107-8def-4fca-93e0-8b32b72fa71c"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{bairro}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="223" y="179" width="170" height="12" uuid="8d1331b9-2c5f-4ace-acf6-8c24481ccfd0"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>MUNICÍPIO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="223" y="191" width="170" height="14" backcolor="#FFFFFF" uuid="86c68f88-bcd0-488e-9071-9130799e7926"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{municipio}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="398" y="179" width="55" height="12" uuid="724d898c-1ac1-4ef4-a88b-69fd0282b688"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>UF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="398" y="191" width="55" height="14" backcolor="#FFFFFF" uuid="21d9c04d-e5d7-46a0-91d4-009661892078"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{sigla_uf}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="458" y="179" width="91" height="12" uuid="ed66f0b8-ece4-4866-b245-cd048e1b02e0"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CEP</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="458" y="191" width="91" height="14" backcolor="#FFFFFF" uuid="704d228f-c243-4626-bb9f-226277c52bae"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cep}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="207" width="70" height="10" uuid="88b0c1c5-8c30-4b2d-8a8d-583b6b3eb1bd"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="true"/>
+        </textElement>
+        <text>CONTATOS:</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="78" y="207" width="471" height="10" backcolor="#FFFFFF" uuid="750fa22e-6f71-4020-97d4-487fc9e1bd9f"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <textFieldExpression>($F{ddd} == null ? "" : "("+$F{ddd}+") " ) + ($F{fone} == null ? "" : $F{fone}.toString()) + ($F{fone2} == null ? "" : " / "+$F{fone2}.toString())</textFieldExpression>
+      </textField>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="223" width="555" height="87" backcolor="#DCE6F1" uuid="3e2bfcb5-d0c4-43ff-8a15-66fc3176711f"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="228" width="175" height="14" backcolor="#DCE6F1" uuid="ed0e3c87-a7e3-452a-872c-5ee95af95baa"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>DADOS DA RENOVAÇÃO DE MATRÍCULA</text>
+      </staticText>
+      <staticText>
+        <reportElement x="8" y="247" width="95" height="12" uuid="737967d0-3ab6-4950-883f-8b29307d7468"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>DATA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="259" width="95" height="14" backcolor="#FFFFFF" uuid="0a4eddbf-82a0-4b22-a4f3-21117bb978dc"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_matricula}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="108" y="247" width="150" height="12" uuid="069287be-8d0c-4f09-a9b6-f37de4418a5d"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>SEGMENTO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="108" y="259" width="150" height="14" backcolor="#FFFFFF" uuid="9898175f-d7ef-4a68-bbb5-7baa2342431c"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_curso}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="263" y="247" width="105" height="12" uuid="22f367b1-8ff6-4691-b761-f18cd185867c"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.5" isBold="false"/>
+        </textElement>
+        <text>ANO DE ESCOLARIZAÇÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="263" y="259" width="105" height="14" backcolor="#FFFFFF" uuid="445952fc-3bd3-44f3-82da-7fe0db9ba735"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.5" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_serie}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="373" y="247" width="95" height="12" uuid="99e7e119-304b-4a18-894e-bbb77d688146"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TURMA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="373" y="259" width="95" height="14" backcolor="#FFFFFF" uuid="ca11fedf-fa72-4283-8872-0d3c7ed834b1"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_turma}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="473" y="247" width="76" height="12" uuid="db76bc62-3ff7-41fb-8d6d-3a88af0a26d4"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TURNO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="473" y="259" width="76" height="14" backcolor="#FFFFFF" uuid="8fb74481-1d44-4b8d-91c8-3f98438a4abf"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_turno}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="283" width="85" height="12" uuid="33e8485d-f4af-4763-ba65-f548074d62a1"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <text>MULTISSERIADO</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="94" y="282" width="30" height="14" backcolor="#FFFFFF" uuid="68a52979-0f53-452a-ba16-daa4f9bc5142"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement x="132" y="283" width="28" height="12" uuid="13e50a5f-588b-403e-93ef-51a16f765897"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <text>EJA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="158" y="282" width="30" height="14" backcolor="#FFFFFF" uuid="6f9f6cc9-7baf-4209-8e04-8d1b82715657"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <textFieldExpression>$F{atual_matricula_curso} != null &amp;&amp; ($F{atual_matricula_curso}.toUpperCase().matches(".*\\bEJA\\b.*") || $F{atual_matricula_curso}.toUpperCase().contains("JOVENS E ADULTOS")) ? "X" : ""</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="205" y="283" width="120" height="12" uuid="785ed8a2-42e6-4c7d-9c6b-36b199003e84"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <text>TRANSPORTE ESCOLAR</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="325" y="282" width="224" height="14" backcolor="#FFFFFF" uuid="bbe71f18-737b-4630-bcb5-ff2254983b2b"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7.5" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{transporte_aluno}</textFieldExpression>
+      </textField>
+      <rectangle>
+        <reportElement mode="Opaque" x="0" y="315" width="555" height="350" backcolor="#DCE6F1" uuid="d98dfa2f-6f18-48eb-b89e-b5882efb9b94"/>
+        <graphicElement>
+          <pen lineWidth="1.0" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement mode="Opaque" x="6" y="320" width="165" height="14" backcolor="#DCE6F1" uuid="38017d66-4fcd-4c00-9f20-c5f0a2f0a266"/>
+        <box>
+          <pen lineWidth="0.8" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="true"/>
+        </textElement>
+        <text>DADOS PESSOAIS DO(A) ALUNO(A)</text>
+      </staticText>
+      <staticText>
+        <reportElement x="8" y="339" width="55" height="12" uuid="559a82d6-03cc-479e-aacf-47d651f8bd5c"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>SEXO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="351" width="55" height="13" backcolor="#FFFFFF" uuid="d0a37e51-a180-4bf9-8748-5b99a2f567bd"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{sexo}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="68" y="339" width="105" height="12" uuid="3983337b-b2de-4e20-a1c0-b52150f0af51"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>ESTADO CIVIL</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="68" y="351" width="105" height="13" backcolor="#FFFFFF" uuid="be83e048-9aa3-4041-85ab-7c5e5f8aca38"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{estado_civil}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="178" y="339" width="190" height="12" uuid="cd9d9840-e2cc-4041-b4f7-8e4f0208eafc"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NATURALIDADE</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="178" y="351" width="190" height="13" backcolor="#FFFFFF" uuid="cb9d7891-62a9-47d6-9c39-001f7269552c"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{municipio_nasc}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="373" y="339" width="55" height="12" uuid="35496ad0-6a78-4bdf-926c-7c2d9a9bb63e"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>UF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="373" y="351" width="55" height="13" backcolor="#FFFFFF" uuid="654429ba-1d12-4848-91ea-2e7664212286"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{municipio_uf}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="433" y="339" width="72" height="12" uuid="1ede8b22-cb17-4dba-8bdc-2ce93776921d"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.7" isBold="false"/>
+        </textElement>
+        <text>NASCIMENTO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="433" y="351" width="72" height="13" backcolor="#FFFFFF" uuid="84d1f567-d158-4f6c-96e1-fa09cba1f9a4"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.7" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_nasc}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="510" y="339" width="39" height="12" uuid="58d6d4fb-95ec-4cf6-93fc-323cc4e9b63c"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.7" isBold="false"/>
+        </textElement>
+        <text>IDADE</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="510" y="351" width="39" height="13" backcolor="#FFFFFF" uuid="9ea0a7ee-5041-4fd9-a218-90482bcc0f52"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_nasc} != null &amp;&amp; $F{data_nasc}.matches("\\d{2}/\\d{2}/\\d{4}") ? String.valueOf(java.time.Period.between(java.time.LocalDate.parse($F{data_nasc}, java.time.format.DateTimeFormatter.ofPattern("dd/MM/yyyy")), java.time.LocalDate.now()).getYears()) : ""</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="367" width="541" height="12" uuid="1c4d1115-d58c-4725-9eeb-752b5789081b"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>COR / RAÇA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="379" width="541" height="13" backcolor="#FFFFFF" uuid="7e50730e-1ded-4094-afec-014362e1e41f"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cor_raca}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="395" width="320" height="12" uuid="64545bfb-d12e-4b3d-a010-1b727ce4d4ba"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CERTIDÃO / Nº</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="407" width="320" height="13" backcolor="#FFFFFF" uuid="935f4262-b913-42a4-a2fd-ec937045b35d"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.5" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{certidao_nascimento}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="333" y="395" width="60" height="12" uuid="b4da4588-6db3-4e5a-85ba-7cb7dfdc19c1"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TERMO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="333" y="407" width="60" height="13" backcolor="#FFFFFF" uuid="daa10ab9-2e35-4714-8eb8-8b1e492fc002"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{certidao_nascimento} != null &amp;&amp; $F{certidao_nascimento}.replaceAll("\\D", "").length() == 32 ? $F{certidao_nascimento}.replaceAll("\\D", "").substring(23, 30) : ($F{num_termo} == null ? "" : $F{num_termo}.toPlainString())</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="398" y="395" width="50" height="12" uuid="f66b1894-92e9-434a-8187-afff306de8a4"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>FOLHA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="398" y="407" width="50" height="13" backcolor="#FFFFFF" uuid="f83e5182-cb97-443a-a1f1-aca1c34dd1ef"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{certidao_nascimento} != null &amp;&amp; $F{certidao_nascimento}.replaceAll("\\D", "").length() == 32 ? $F{certidao_nascimento}.replaceAll("\\D", "").substring(20, 23) : ($F{num_folha} == null ? "" : $F{num_folha}.toPlainString())</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="453" y="395" width="96" height="12" uuid="b6449e43-1d56-4f0c-bc51-0688df405acf"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>LIVRO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="453" y="407" width="96" height="13" backcolor="#FFFFFF" uuid="d9e428f3-64c2-4ede-a3b9-9e058bce0f8f"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{certidao_nascimento} != null &amp;&amp; $F{certidao_nascimento}.replaceAll("\\D", "").length() == 32 ? $F{certidao_nascimento}.replaceAll("\\D", "").substring(15, 20) : ($F{num_livro} == null ? "" : $F{num_livro})</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="423" width="105" height="12" uuid="ac460af7-9066-4f41-a006-81d50a6aacfe"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.7" isBold="false"/>
+        </textElement>
+        <text>DATA DE EMISSÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="435" width="105" height="13" backcolor="#FFFFFF" uuid="ea12bd40-6763-4b8c-9b2f-011072d59250"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.7" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_emissao_cert_civil}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="118" y="423" width="276" height="12" uuid="41a374c3-aa87-41ee-8021-15ae479c3b49"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CARTÓRIO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="118" y="435" width="276" height="13" backcolor="#FFFFFF" uuid="3a924d19-6f8d-4558-a5de-a99306421458"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cartorio_cert_civil}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="399" y="423" width="150" height="12" uuid="95abe123-7800-4a5d-ae8f-e02c26db8430"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NIS</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="399" y="435" width="150" height="13" backcolor="#FFFFFF" uuid="1b9eef26-3db9-47a7-8f26-6e15a5004c4e"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{pis} == null ? "" : $F{pis}.toString()</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="451" width="120" height="12" uuid="d63709f7-1ffb-4830-ab46-16f0acc0bcb8"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>RG</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="463" width="120" height="13" backcolor="#FFFFFF" uuid="affd9241-9de1-42be-b11b-55b1cdda7907"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{rg}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="133" y="451" width="105" height="12" uuid="f8d2896f-2cf2-467d-9572-d504dbe4591d"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.7" isBold="false"/>
+        </textElement>
+        <text>DATA DE EMISSÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true" pattern="dd/MM/yyyy">
+        <reportElement mode="Opaque" x="133" y="463" width="105" height="13" backcolor="#FFFFFF" uuid="da5cc6b1-daa3-425e-a2b3-2c2d1d856094"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.7" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_exp_rg}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="243" y="451" width="165" height="12" uuid="dec54b37-8329-4c72-ad64-1bd9db404b44"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.7" isBold="false"/>
+        </textElement>
+        <text>ÓRGÃO EMISSOR / UF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="243" y="463" width="165" height="13" backcolor="#FFFFFF" uuid="fd2ad4e1-2c75-42ac-b374-e2ed80d0b419"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="6.7" isBold="false"/>
+        </textElement>
+        <textFieldExpression>($F{orgao_emissor_rg} == null ? "" : $F{orgao_emissor_rg}) + ($F{sigla_uf_exp_rg} == null ? "" : " / "+$F{sigla_uf_exp_rg})</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="413" y="451" width="136" height="12" uuid="6d643dec-4b38-446b-a194-c1defb16fea3"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CPF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="413" y="463" width="136" height="13" backcolor="#FFFFFF" uuid="d0d0de1b-730c-4c73-b096-f23cfdef388f"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cpf}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="479" width="220" height="12" uuid="3f7aa285-924c-4f67-a79b-9993a30b5344"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TÍTULO DE ELEITOR</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="491" width="220" height="13" backcolor="#FFFFFF" uuid="16c43fb0-fdad-43b3-8483-9921c7ae4f2e"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{num_tit_eleitor}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="233" y="479" width="80" height="12" uuid="eff973c7-566e-4ec6-97f5-b07caab7c2f0"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>ZONA</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="233" y="491" width="80" height="13" backcolor="#FFFFFF" uuid="d5a107a8-da36-45fa-b4a2-ba405b504aa1"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{zona_tit_eleitor}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="318" y="479" width="80" height="12" uuid="92343467-72c1-4732-b3a4-3009b723ad3d"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>SEÇÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="318" y="491" width="80" height="13" backcolor="#FFFFFF" uuid="6acd9fc9-d576-48fb-b322-148e76f91db9"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{secao_tit_eleitor}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="403" y="479" width="146" height="12" uuid="5f28edef-e02b-4027-ad44-f6f1d4ded2f2"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>BENEFÍCIO(S)</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="403" y="491" width="146" height="13" backcolor="#FFFFFF" uuid="4f774470-74c7-45b1-9257-2668503d88f9"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{beneficio} == null ? "" : $F{beneficio}.replaceAll(" &lt;br&gt; ", ", ")</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="507" width="360" height="12" uuid="5d657613-d814-4115-b194-786351dc342c"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>O(A) ALUNO(A) MORA COM</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="8" y="519" width="360" height="15" backcolor="#FFFFFF" uuid="7537a4ea-9e15-4310-9f76-1e4a6fcdf40f"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement x="373" y="507" width="176" height="12" uuid="a4066a79-a7d8-4891-a679-69e032f167c6"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>GRAU DE PARENTESCO</text>
+      </staticText>
+      <rectangle>
+        <reportElement mode="Opaque" x="373" y="519" width="176" height="15" backcolor="#FFFFFF" uuid="1faba57b-7e70-4578-aab2-fe80e581fc9f"/>
+        <graphicElement>
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </graphicElement>
+      </rectangle>
+      <staticText>
+        <reportElement x="8" y="535" width="330" height="12" uuid="0c55ba3b-57ab-44e6-93fa-49ba5a2f6af0"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME COMPLETO DA MÃE</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="547" width="330" height="13" backcolor="#FFFFFF" uuid="f762f5ce-c99f-49b5-8e03-50712d064f98"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{nm_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="343" y="535" width="96" height="12" uuid="f4776929-5a97-4d9b-8ec0-c79f85b6cc20"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>RG</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="343" y="547" width="96" height="13" backcolor="#FFFFFF" uuid="257a46f8-c5ce-4cee-b024-dc36284bc284"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{rg_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="444" y="535" width="105" height="12" uuid="72d0c1e1-21c5-4da2-8617-991685247aed"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CPF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="444" y="547" width="105" height="13" backcolor="#FFFFFF" uuid="01a9f28a-7e1b-4765-afc6-b01bc50c928f"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cpf_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="563" width="110" height="12" uuid="5fef9c03-aad5-49bf-b3df-b00957f00ef6"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>DATA NASCIMENTO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="575" width="110" height="13" backcolor="#FFFFFF" uuid="e72020c0-259c-4d54-bc5c-2fa5700a03c3"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_nasc_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="123" y="563" width="255" height="12" uuid="e60e162e-7f8f-485f-b780-395fcda03a3d"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>PROFISSÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="123" y="575" width="255" height="13" backcolor="#FFFFFF" uuid="395c1ed7-83da-440c-9bab-ef30489514a7"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{profissao_mae}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="383" y="563" width="166" height="12" uuid="67c98d49-13eb-46ff-a3b1-7a3f8fe337aa"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TELEFONE</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="383" y="575" width="166" height="13" backcolor="#FFFFFF" uuid="3ca3f2a9-2442-42d3-b587-b73d1844d109"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>($F{ddd_mae} == null ? "" : "("+$F{ddd_mae}+") " ) + ($F{telefone_mae} == null ? "" : $F{telefone_mae})</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="591" width="330" height="12" uuid="9125e462-64f9-48ae-bbb9-ca4ad9c1583d"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>NOME COMPLETO DO PAI</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="603" width="330" height="13" backcolor="#FFFFFF" uuid="e7fddb49-5302-48f9-9bff-140b5edfca87"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{nm_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="343" y="591" width="96" height="12" uuid="67a9a4b9-25c3-46f8-ae6d-a186dfbd2b49"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>RG</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="343" y="603" width="96" height="13" backcolor="#FFFFFF" uuid="23e1b6d4-1b30-472b-abdf-8f41c87cbe2d"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{rg_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="444" y="591" width="105" height="12" uuid="7287d558-6c85-4b35-80aa-2c578673fd48"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>CPF</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="444" y="603" width="105" height="13" backcolor="#FFFFFF" uuid="e048eb8a-1ba1-4cf0-aa94-74e57798b98c"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{cpf_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="8" y="619" width="110" height="12" uuid="5d3351de-a3eb-479e-9388-a7e2d8ec3374"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>DATA NASCIMENTO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="8" y="631" width="110" height="13" backcolor="#FFFFFF" uuid="f4239b15-a6ee-4320-b3b0-d76c92bc1b4a"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{data_nasc_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="123" y="619" width="255" height="12" uuid="2dba12fa-5260-4445-a49a-3212d70080ca"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>PROFISSÃO</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="123" y="631" width="255" height="13" backcolor="#FFFFFF" uuid="f7aa2c1b-bf2b-402d-9574-a967d11b30db"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>$F{profissao_pai}</textFieldExpression>
+      </textField>
+      <staticText>
+        <reportElement x="383" y="619" width="166" height="12" uuid="11568006-9e85-4848-9596-ef5f68eb1e9d"/>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <text>TELEFONE</text>
+      </staticText>
+      <textField isBlankWhenNull="true">
+        <reportElement mode="Opaque" x="383" y="631" width="166" height="13" backcolor="#FFFFFF" uuid="b0d73c11-23d4-47bd-a06e-998a0cc701d7"/>
+        <box leftPadding="3" rightPadding="3">
+          <pen lineWidth="0.6" lineColor="#000000"/>
+        </box>
+        <textElement textAlignment="Left" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>($F{ddd_pai} == null ? "" : "("+$F{ddd_pai}+") " ) + ($F{telefone_pai} == null ? "" : $F{telefone_pai})</textFieldExpression>
+      </textField>
+      <textField isBlankWhenNull="true">
+        <reportElement x="8" y="674" width="541" height="15" uuid="7cfaaa36-a746-4da9-820b-22928ae84ea9"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="8" isBold="false"/>
+        </textElement>
+        <textFieldExpression>($F{cidade_instituicao} == null ? "" : $F{cidade_instituicao}.toUpperCase(new java.util.Locale("pt", "BR")))+", "+new java.text.SimpleDateFormat("dd 'DE' MMMM 'DE' yyyy", new java.util.Locale("pt", "BR")).format(new java.util.Date()).toUpperCase(new java.util.Locale("pt", "BR"))</textFieldExpression>
+      </textField>
+      <line>
+        <reportElement x="35" y="713" width="215" height="1" uuid="83dccdeb-59b8-47a4-9468-3eeb43d910d4"/>
+        <graphicElement>
+          <pen lineWidth="0.6"/>
+        </graphicElement>
+      </line>
+      <line>
+        <reportElement x="305" y="713" width="215" height="1" uuid="5eba91b0-5f54-4f4b-85f0-5361e081cf52"/>
+        <graphicElement>
+          <pen lineWidth="0.6"/>
+        </graphicElement>
+      </line>
+      <staticText>
+        <reportElement x="35" y="715" width="215" height="20" uuid="966b7159-434e-4c66-8123-f0312310d879"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <text>ASSINATURA DO(A) ALUNO(A) OU RESPONSÁVEL</text>
+      </staticText>
+      <staticText>
+        <reportElement x="305" y="715" width="215" height="20" uuid="53b425a3-9cca-4631-88c9-2e6e45461c9a"/>
+        <textElement textAlignment="Center" verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="7" isBold="false"/>
+        </textElement>
+        <text>FUNCIONÁRIO(A) RESPONSÁVEL PELA RENOVAÇÃO</text>
+      </staticText>
+    </band>
+  </detail>
+</jasperReport>

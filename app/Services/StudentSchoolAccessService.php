@@ -11,7 +11,12 @@ class StudentSchoolAccessService
 {
     public function canEdit(User $user, LegacyStudent|int $student): bool
     {
-        if ($user->isAdmin() || $user->isInstitutional()) {
+        $restrictSchoolLevelEditing = config(
+            'legacy.app.alunos.restringir_edicao_nivel_escola',
+            false
+        );
+
+        if (!$restrictSchoolLevelEditing || !$user->isSchooling()) {
             return true;
         }
 

@@ -37,6 +37,8 @@ class StudentSchoolAccessServiceTest extends TestCase
 
     public function test_user_from_registration_school_can_edit_ongoing_student(): void
     {
+        config()->set('legacy.app.alunos.restringir_edicao_nivel_escola', true);
+
         $user = LegacyUserFactory::new()->create([
             'ref_cod_tipo_usuario' => LegacyUserTypeFactory::new()->create([
                 'nivel' => LegacyUserType::LEVEL_SCHOOLING,
@@ -59,6 +61,8 @@ class StudentSchoolAccessServiceTest extends TestCase
 
     public function test_user_from_another_school_cannot_edit_ongoing_student(): void
     {
+        config()->set('legacy.app.alunos.restringir_edicao_nivel_escola', true);
+
         $user = LegacyUserFactory::new()->create([
             'ref_cod_tipo_usuario' => LegacyUserTypeFactory::new()->create([
                 'nivel' => LegacyUserType::LEVEL_SCHOOLING,
@@ -80,8 +84,32 @@ class StudentSchoolAccessServiceTest extends TestCase
         $this->assertFalse($this->service->canCreateRegistration($student));
     }
 
+    public function test_school_level_user_can_edit_student_from_another_school_when_restriction_is_disabled(): void
+    {
+        config()->set('legacy.app.alunos.restringir_edicao_nivel_escola', false);
+
+        $user = LegacyUserFactory::new()->create([
+            'ref_cod_tipo_usuario' => LegacyUserTypeFactory::new()->create([
+                'nivel' => LegacyUserType::LEVEL_SCHOOLING,
+            ]),
+        ]);
+        $registrationSchool = LegacySchoolFactory::new()->create();
+        $student = LegacyStudentFactory::new()->create();
+
+        LegacyRegistrationFactory::new()->create([
+            'ref_cod_aluno' => $student,
+            'ref_ref_cod_escola' => $registrationSchool,
+            'ativo' => 1,
+            'aprovado' => RegistrationStatus::ONGOING,
+        ]);
+
+        $this->assertTrue($this->service->canEdit($user, $student));
+    }
+
     public function test_admin_can_edit_ongoing_student_from_any_school(): void
     {
+        config()->set('legacy.app.alunos.restringir_edicao_nivel_escola', true);
+
         $user = LegacyUserFactory::new()->admin()->create();
         $school = LegacySchoolFactory::new()->create();
         $student = LegacyStudentFactory::new()->create();
@@ -98,6 +126,8 @@ class StudentSchoolAccessServiceTest extends TestCase
 
     public function test_institutional_user_can_edit_ongoing_student_from_any_school(): void
     {
+        config()->set('legacy.app.alunos.restringir_edicao_nivel_escola', true);
+
         $user = LegacyUserFactory::new()->institutional()->create();
         $school = LegacySchoolFactory::new()->create();
         $student = LegacyStudentFactory::new()->create();
@@ -112,13 +142,42 @@ class StudentSchoolAccessServiceTest extends TestCase
         $this->assertTrue($this->service->canEdit($user, $student));
     }
 
-    public function test_finished_registration_does_not_restrict_student(): void
+    public function test_admin_can_edit_ongoing_student_when_school_level_restriction_is_enabled(): void
     {
-        $user = LegacyUserFactory::new()->create();
+        config()->set('legacy.app.alunos.restringir_edicao_nivel_escola', true);
+
+        $user = LegacyUserFactory::new()->admin()->create();
+        $school = LegacySchoolFactory::new()->create();
         $student = LegacyStudentFactory::new()->create();
 
         LegacyRegistrationFactory::new()->create([
             'ref_cod_aluno' => $student,
+            'ref_ref_cod_escola' => $school,
+            'ativo' => 1,
+            'aprovado' => RegistrationStatus::ONGOING,
+        ]);
+
+        $this->assertTrue($this->service->canEdit($user, $student));
+    }
+
+    public function test_finished_registration_does_not_restrict_school_level_user(): void
+    {
+        config()->set('legacy.app.alunos.restringir_edicao_nivel_escola', true);
+
+        $user = LegacyUserFactory::new()->create([
+            'ref_cod_tipo_usuario' => LegacyUserTypeFactory::new()->create([
+                'nivel' => LegacyUserType::LEVEL_SCHOOLING,
+            ]),
+        ]);
+        $userSchool = LegacySchoolFactory::new()->create();
+        $registrationSchool = LegacySchoolFactory::new()->create();
+        $student = LegacyStudentFactory::new()->create();
+
+        $user->schools()->attach($userSchool);
+
+        LegacyRegistrationFactory::new()->create([
+            'ref_cod_aluno' => $student,
+            'ref_ref_cod_escola' => $registrationSchool,
             'ativo' => 1,
             'aprovado' => RegistrationStatus::APPROVED,
         ]);
